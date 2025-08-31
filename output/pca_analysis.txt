@@ -1,0 +1,8 @@
+PRINCIPAL COMPONENT ANALYSIS RESULTS
+====================================
+
+Variance explained by PC1: 0.4427 (44.27%)
+Variance explained by PC2: 0.1897 (18.97%)
+Total variance captured by 2 components: 0.6324 (63.24%)
+
+PCA components (loadings) have been saved to 'pca_results.csv'

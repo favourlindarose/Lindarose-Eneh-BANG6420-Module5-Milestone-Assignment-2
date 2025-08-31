@@ -1,0 +1,20 @@
+LOGISTIC REGRESSION PERFORMANCE METRICS
+========================================
+
+Accuracy: 0.9474 (94.74%)
+
+Confusion Matrix:
+[[  40    2]
+ [   4   68]]
+
+Classification Report:
+Precision (Malignant): 0.9091
+Recall (Malignant):    0.9524
+F1-Score (Malignant):  0.9302
+
+Precision (Benign):    0.9714
+Recall (Benign):       0.9444
+F1-Score (Benign):     0.9577
+
+Model Coefficients: [-2.00560974  1.12577144]
+Model Intercept:    0.30872675849711706
